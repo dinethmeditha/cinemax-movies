@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax - Movie Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<!-- URL - http://localhost/cinemax/ -->
+<body>
+    <div class="container">
+        <header>
+            <img src="images/logo.png" alt="Cinemax Logo" class="logo">
+            <h1>CineMax</h1>
+            <p>Your Ultimate Movie Experience</p>
+            <div class="theme-switch">
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <!-- Movie Selection -->
+            <section class="movie-selection">
+                <h2>Select a Movie</h2>
+                <div class="movies-grid">
+                    <div class="movie-card" data-movie="avengers" data-price="1500.00">
+                        <img src="https://via.placeholder.com/200x300/FF6B6B/FFFFFF?text=Avengers" alt="Avengers: Endgame">
+                        <h3>Avengers: Endgame</h3>
+                        <p class="genre">Action, Adventure</p>
+                        <p class="price">LKR 1500.00</p>
+                    </div>
+                    <div class="movie-card" data-movie="inception" data-price="1200.00">
+                        <img src="https://via.placeholder.com/200x300/4ECDC4/FFFFFF?text=Inception" alt="Inception">
+                        <h3>Inception</h3>
+                        <p class="genre">Sci-Fi, Thriller</p>
+                        <p class="price">LKR 1200.00</p>
+                    </div>
+                    <div class="movie-card" data-movie="joker" data-price="1400.00">
+                        <img src="https://via.placeholder.com/200x300/45B7D1/FFFFFF?text=Joker" alt="Joker">
+                        <h3>Joker</h3>
+                        <p class="genre">Drama, Crime</p>
+                        <p class="price">LKR 1400.00</p>
+                    </div>
+                    <div class="movie-card" data-movie="parasite" data-price="1300.00">
+                        <img src="https://via.placeholder.com/200x300/96CEB4/FFFFFF?text=Parasite" alt="Parasite">
+                        <h3>Parasite</h3>
+                        <p class="genre">Thriller, Drama</p>
+                        <p class="price">LKR 1300.00</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Showtime Selection -->
+            <section class="showtime-selection" style="display: none;">
+                <h2>Select Showtime</h2>
+                <div class="showtimes">
+                    <button class="time-btn" data-time="10:00 AM">10:00 AM</button>
+                    <button class="time-btn" data-time="1:00 PM">1:00 PM</button>
+                    <button class="time-btn" data-time="4:00 PM">4:00 PM</button>
+                    <button class="time-btn" data-time="7:00 PM">7:00 PM</button>
+                    <button class="time-btn" data-time="10:00 PM">10:00 PM</button>
+                </div>
+            </section>
+
+            <!-- Seat Selection -->
+            <section class="seat-selection" style="display: none;">
+                <h2>Select Your Seats</h2>
+                <div class="theater">
+                    <div class="loader"></div>
+                    <div class="screen">SCREEN</div>
+                    <div class="seats-container">
+                        <div class="seat-row" data-row="A">
+                            <span class="row-label">A</span>
+                            <div class="seat" data-seat="1"></div>
+                            <div class="seat" data-seat="2"></div>
+                            <div class="seat" data-seat="3"></div>
+                            <div class="seat" data-seat="4"></div>
+                            <div class="seat" data-seat="5"></div>
+                            <div class="seat" data-seat="6"></div>
+                            <div class="seat" data-seat="7"></div>
+                            <div class="seat" data-seat="8"></div>
+                            <span class="row-label">A</span>
+                        </div>
+                        <div class="seat-row" data-row="B">
+                            <span class="row-label">B</span>
+                            <div class="seat" data-seat="1"></div>
+                            <div class="seat" data-seat="2"></div>
+                            <div class="seat" data-seat="3"></div>
+                            <div class="seat" data-seat="4"></div>
+                            <div class="seat" data-seat="5"></div>
+                            <div class="seat" data-seat="6"></div>
+                            <div class="seat" data-seat="7"></div>
+                            <div class="seat" data-seat="8"></div>
+                            <span class="row-label">B</span>
+                        </div>
+                        <div class="seat-row" data-row="C">
+                            <span class="row-label">C</span>
+                            <div class="seat" data-seat="1"></div>
+                            <div class="seat" data-seat="2"></div>
+                            <div class="seat" data-seat="3"></div>
+                            <div class="seat" data-seat="4"></div>
+                            <div class="seat" data-seat="5"></div>
+                            <div class="seat" data-seat="6"></div>
+                            <div class="seat" data-seat="7"></div>
+                            <div class="seat" data-seat="8"></div>
+                            <span class="row-label">C</span>
+                        </div>
+                        <div class="seat-row" data-row="D">
+                            <span class="row-label">D</span>
+                            <div class="seat" data-seat="1"></div>
+                            <div class="seat" data-seat="2"></div>
+                            <div class="seat" data-seat="3"></div>
+                            <div class="seat" data-seat="4"></div>
+                            <div class="seat" data-seat="5"></div>
+                            <div class="seat" data-seat="6"></div>
+                            <div class="seat" data-seat="7"></div>
+                            <div class="seat" data-seat="8"></div>
+                            <span class="row-label">D</span>
+                        </div>
+                        <div class="seat-row" data-row="E">
+                            <span class="row-label">E</span>
+                            <div class="seat" data-seat="1"></div>
+                            <div class="seat" data-seat="2"></div>
+                            <div class="seat" data-seat="3"></div>
+                            <div class="seat" data-seat="4"></div>
+                            <div class="seat" data-seat="5"></div>
+                            <div class="seat" data-seat="6"></div>
+                            <div class="seat" data-seat="7"></div>
+                            <div class="seat" data-seat="8"></div>
+                            <span class="row-label">E</span>
+                        </div>
+                    </div>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <div class="seat available"></div>
+                            <span>Available</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="seat selected"></div>
+                            <span>Selected</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="seat occupied"></div>
+                            <span>Occupied</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Booking Summary -->
+            <section class="booking-summary" style="display: none;">
+                <h2>Booking Summary</h2>
+                <div class="summary-details">
+                    <div class="summary-item">
+                        <span class="label">Movie:</span>
+                        <span id="selected-movie">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Showtime:</span>
+                        <span id="selected-time">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Seats:</span>
+                        <span id="selected-seats">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Total Amount:</span>
+                        <span id="total-amount">LKR 0.00</span>
+                    </div>
+                </div>
+                
+                <form class="customer-form">
+                    <h3>Customer Details</h3>
+                    <div class="form-group">
+                        <label for="customer-name">Full Name:</label>
+                        <input type="text" id="customer-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-email">Email:</label>
+                        <input type="email" id="customer-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-phone">Phone:</label>
+                        <input type="tel" id="customer-phone" required>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Navigation Buttons -->
+            <div class="navigation">
+                <button id="back-btn" style="display: none;">Back</button>
+                <button id="next-btn" style="display: none;">Next</button>
+                <button id="book-btn" style="display: none;">Book Tickets</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h2>🎉 Booking Confirmed!</h2>
+            <p>Your tickets have been successfully booked.</p>
+            <div id="booking-details"></div>
+            <button id="close-modal">Close</button>
+        </div>
+    </div>
+</body>
+</html>
